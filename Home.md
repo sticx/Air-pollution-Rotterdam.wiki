@@ -10,6 +10,3 @@ http://www.dcmr.nl/cijfers/luchtmetingen
 https://nos.nl/artikel/2189364-rechter-snel-vonnis-of-staat-meer-moet-doen-tegen-luchtvervuiling.html
 http://www.binnenlandsbestuur.nl/ruimte-en-milieu/nieuws/luchtkwaliteit-grote-steden-slecht.9557565.lynkx
 http://ec.europa.eu/environment/air/quality/standards.htm
-
-Gui sketch:
-<img src="https://github.com/sticx/Air-pollution-Rotterdam/blob/master/GUI%20sketch.jpeg" width="800" height="600">
