@@ -26,3 +26,5 @@ Info on industry + companies location + pollution: couldn't find
 other stats, might be useful later on: 
 https://rotterdam.buurtmonitor.nl/
 rotterdamopendata.nl
+www.luchtmeetnet.nl
+http://www.clo.nl/onderwerpen/luchtkwaliteit
