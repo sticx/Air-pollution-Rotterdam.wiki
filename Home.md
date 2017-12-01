@@ -14,3 +14,4 @@ http://www.dcmr.nl/cijfers/luchtmetingen
 https://nos.nl/artikel/2189364-rechter-snel-vonnis-of-staat-meer-moet-doen-tegen-luchtvervuiling.html
 http://www.binnenlandsbestuur.nl/ruimte-en-milieu/nieuws/luchtkwaliteit-grote-steden-slecht.9557565.lynkx
 http://ec.europa.eu/environment/air/quality/standards.htm
+http://www.rivm.nl/Documenten_en_publicaties/Wetenschappelijk/Rapporten/2015/mei/Luchtkwaliteitsindex_Aanbevelingen_voor_de_samenstelling_en_duiding
