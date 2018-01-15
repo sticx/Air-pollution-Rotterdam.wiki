@@ -1,7 +1,6 @@
 ### Group 5!
 
 Mark Witvliet - 4103661,
-Juan Patino Guerra - 4628047,
 Natasja van Heerden - 4136726 
 
 Welcome to the Air-pollution-Rotterdam wiki!
