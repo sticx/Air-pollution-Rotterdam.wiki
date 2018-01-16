@@ -8,9 +8,9 @@ With this tool decision makers will gain insight of air quality levels of the en
 
 3. The user can then select any combination of the critical points he is interested in, in this case hospitals, schools or nursing homes. This will show the location of these critical points on the map. 
 
-4. The user can then look for the points that lay in an area with higher air pollution levels that the user wants. The user can zoom in to such a point and look for possible air pollution sources. Both primary roads and heavy industry locations are enabled by default, but can be disabled if required. 
+4. When the user has found a less than desirable situation that needs to be improved. He can zoom in to view the situation in more detail and look for possible air pollution sources. Both primary roads and heavy industry locations are enabled by default, but can be disabled if required. 
 
-5. 
+5. Next he can select the neighbourhood in question with the "select neighbourhood" button in the _Information and Reporting tab_ to get more information about the area. <br> ![](https://i.imgur.com/e8lpbCX.png)
 
 # Graphical User Interface Design
 
