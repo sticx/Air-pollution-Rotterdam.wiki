@@ -1,23 +1,23 @@
-Info on schools / hospitals (+potential other important locations): OSM_2016_Rotterdam_POIs folder
+The following datasets were used during the development of the tool.
+
+Locations of schools / hospitals / nursing homes: OSM_2016_Rotterdam_POIs folder
 filetype: shapefile
-source: brightspace
+source: brightspace/GEO1005 course 
 
 info Neighborhoods: CBS_2015_Rotterdam_buurt folder
 filetype: shapefile
-source: brightspace
+source: brightspace/GEO1005 course 
 
-Pollution levels: result_rotterdam_g599_mt2017_j2016_rpgw.csv dataset
+Pollution levels dataset: result_rotterdam_g599_mt2017_j2016_rpgw.csv
 filetype: .csv
-source: "www.nsl-monitoring.nl":www.nsl-monitoring.nl
+source: www.nsl-monitoring.nl
 
-Neighborhood population: Population neighborhoods Rotterdam.xlsx dataset
+Neighborhood population dataset: Population neighborhoods Rotterdam.xlsx
 filetype: .xlsx
 source: "https://rotterdam.buurtmonitor.nl/jive":https://rotterdam.buurtmonitor.nl/jive
 
-Zoning plan (Bestemmingsplan): not possible to view without paying
-Found these websites on the subject:
+Zoning plan (Bestemmingsplan): Was considered during development but not possible to download files without paying
 http://www.gis.rotterdam.nl/gisweb2/default.aspx
-http://www.gis.rotterdam.nl/rik/rik.html
 http://www.ruimtelijkeplannen.nl/web-roo/roo/bestemmingsplannen_p?tabFilter=VISIE
 https://www.planviewer.nl/bestemmingsplannen/Rotterdam
 
