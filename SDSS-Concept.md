@@ -1,6 +1,6 @@
 # User Tasks Flow
 
-1. Mark, the Environmental Rotterdam guy, will use the program developed to see how are the current levels of PM2.5 in different points in the city through the program developed.
+1. The user will use the program developed to see how are the current levels of PM2.5 in different points in the city through the program developed.
 
 2. He will select how different changes in different decisions (policies) would affect the air quality (specially near houses and where the children are). Those options would be:
     - Modify roads capacity
