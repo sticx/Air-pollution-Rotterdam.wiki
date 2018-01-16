@@ -1,4 +1,5 @@
 # User Tasks Flow
+With this tool decision makers will gain insight of air quality levels of the entire Rotterdam area. The goal of this plugin is to support the municipality in making decisions regarding air quality in and around their city. 
 
 1. The user will use the program developed to see how are the current levels of PM2.5 in different points in the city through the program developed.
 
