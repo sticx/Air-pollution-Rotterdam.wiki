@@ -1,19 +1,16 @@
 # User Tasks Flow
 With this tool decision makers will gain insight of air quality levels of the entire Rotterdam area. The goal of this plugin is to support the municipality in making decisions regarding air quality in and around their city. 
 
-1. The user will use the program developed to see how are the current levels of PM2.5 in different points in the city through the program developed.
+1. The user can select the type of air pollution he wants to see on the map, he can choose from the pollution levels of PM2.5, PM10 or NO2. This will show the yearly averages of the selected pollution type on the map.
 
-2. He will select how different changes in different decisions (policies) would affect the air quality (specially near houses and where the children are). Those options would be:
-    - Modify roads capacity
-    - Change roads directions
-    - Build parks nearby
-    - Other options not considered yet
+2. The user can set the maximum value of the selected pollution type, every value above the set maximum value will show up as orange or red on the map. <br>
+![](https://i.imgur.com/nwfhDTU.png)
 
-3. After selecting the option he would like to evaluate, he will see what would happen to the traffic congestion of the city and how that will reduce PM2.5 in specific parts according to the local simulation made.
+3. The user can then select any combination of the critical points he is interested in, in this case hospitals, schools or nursing homes. This will show the location of these critical points on the map. 
 
-4. He would implement the most suitable decision according to the different options built from him.
+4. 
 
-5. If things go fine… he will use the program again when new levels are detected
+5. 
 
 # Graphical User Interface Design
 
