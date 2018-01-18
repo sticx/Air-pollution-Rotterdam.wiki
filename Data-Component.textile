@@ -1,3 +1,5 @@
+## Used datasets
+
 The following datasets were used during the development of the tool.
 
 Locations of schools / hospitals / nursing homes: OSM_2016_Rotterdam_POIs folder
@@ -28,3 +30,5 @@ https://rotterdam.buurtmonitor.nl/
 rotterdamopendata.nl
 www.luchtmeetnet.nl
 http://www.clo.nl/onderwerpen/luchtkwaliteit
+
+## UML Model
