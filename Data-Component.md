@@ -32,6 +32,5 @@ www.luchtmeetnet.nl
 http://www.clo.nl/onderwerpen/luchtkwaliteit
 
 ## UML Model
-This is the Data Model in UML 'notation'.
 ![](https://i.imgur.com/OaLZ2Qx.png?1)
 **Figure:** UML Diagram Air Quality Rotterdam
