@@ -18,7 +18,7 @@ such as:
    * Google Satellite: Offline version
 
 ## 2. Data analysis 
-This tool provides an easy way to point out the areas with higher air pollution than other parts of the city of Rotterdam. It does this with the help of several databases, which contain three kinds of air pollution. These levels are then compared to the set maximum value of air particles that the user is able to set. After this initial setup the user is able to determine,  with the help of the sdss, which areas have air quality problems and if this needs to be resolved.
+This plugin provides an easy way to point out the areas with higher air pollution than other parts of the city of Rotterdam. It does this with the help of several databases, which contain three kinds of air pollution. These levels are then compared to the set maximum value of air particles that the user is able to set. After this initial setup the user is able to determine,  with the help of the sdss, which areas have air quality problems, what their possible cause could be and if this needs to be resolved.
 
 ## 3. Output parameters
-To report about their findings, the user can 
+To report about their findings, the user can report about their findings with the report tool. He automatically gets extensive information about the neighborhood he wants to report about. And the user can add write down their findings in a note, which gets added to the report. 
