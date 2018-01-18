@@ -4,21 +4,25 @@ The following datasets were used during the development of the tool.
 
 * OSM_2016_Rotterdam_POIs
   * extracted: Information about schools, hospitals, nursing homes (names, location)
+  * layers: Schools, Hospitals, Nursing_homes
   * filetype: shapefile
   * source: brightspace/GEO1005 course 
 
 * CBS_2015_Rotterdam_buurt 
   * extracted: Information about Neighborhoods (names, population statistics), neighborhood outlines: 
+  * layers: Rotterdam_neighbourhoods_cleaned
   * filetype: shapefile
   * source: brightspace/GEO1005 course, CBS
 
 * Pollution levels dataset: result_rotterdam_g599_mt2017_j2016_rpgw.csv
    * extracted: Data points with yearly average for PM10, PM2,5 and NO2 in μg/m3
+   * layers: no2_concentration, pm10_concentration, pm25_concentration
    * filetype: .csv
    * source: www.nsl-monitoring.nl
 
 * ligging_industrie_co2
    * extracted: Industry locations, names
+   * layer: Industry
    * filetype: shapefile
    * source: Dr. Jorge Lopes Gil
 
@@ -26,6 +30,11 @@ The following datasets were used during the development of the tool.
    * extracted: Primary Roads
    * filetype: converted from .gml to .shp
    * source: brightspace/GEO1005 course, Top10NL
+
+* Google maps street & satellite view
+   * extracted: background maps
+   * filetype: tiff & online
+   * source: OpenLayers Plugin
 
 ## UML Model
 ![](https://i.imgur.com/OaLZ2Qx.png?1)
