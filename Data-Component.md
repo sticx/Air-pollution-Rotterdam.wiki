@@ -32,4 +32,4 @@ www.luchtmeetnet.nl
 http://www.clo.nl/onderwerpen/luchtkwaliteit
 
 ## UML Model
-![](https://imgur.com/m60dWAo)
+![](https://i.imgur.com/m60dWAo.png?1)
