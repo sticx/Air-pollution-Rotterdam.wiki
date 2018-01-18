@@ -1,4 +1,3 @@
-# User Tasks Flow
 With this tool decision makers will gain insight of air quality levels of the entire Rotterdam area. The goal of this plugin is to support the municipality in making decisions regarding air quality in and around their city. 
 
 1. The user can select the type of air pollution he wants to see on the map, he can choose from the pollution levels of PM2.5, PM10 or NO2. This will show the yearly averages of the selected pollution type on the map.
