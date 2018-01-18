@@ -13,7 +13,7 @@ The following datasets were used during the development of the tool.
   * source: brightspace/GEO1005 course, CBS
 
 * Pollution levels dataset: result_rotterdam_g599_mt2017_j2016_rpgw.csv
-   * extracted: Data points with yearly average of PM10, PM2,5 and NO2 in μg/m3
+   * extracted: Data points with yearly average for PM10, PM2,5 and NO2 in μg/m3
    * filetype: .csv
    * source: www.nsl-monitoring.nl
 
