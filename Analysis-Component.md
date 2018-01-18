@@ -2,12 +2,12 @@
 AirQ uses the following layers to be able to analyze the situation, more background information about these layers is found in the Data chapter:
 
 - Rotterdam_neighbourhoods_cleaned: a neighborhood shape file including date, retrieved from CBS, clipped to show only Rotterdam area.
-- no2_concentration
-- pm10_concentration
-- pm25_concentration
-- Schools
-- Hospitals
-- Nursing_homes
+- no2_concentration (level of yearly no2 concentration in μg/m3)
+- pm10_concentration (level of yearly pm10 concentration in μg/m3)
+- pm25_concentration (level of yearly pm2.5 concentration in μg/m3)
+- Schools (location of schools)
+- Hospitals (location of hospitals)
+- Nursing_homes (location of nursing homes)
 - Industry (possible source of air pollution)
 - Roads (possible source of air pollution)
 - Various background options, (Background layers give a sense of spatial awareness, the user knows where is on the map.)
