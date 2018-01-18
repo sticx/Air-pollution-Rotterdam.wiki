@@ -2,17 +2,20 @@
 
 The following datasets were used during the development of the tool.
 
-Locations of schools / hospitals / nursing homes: OSM_2016_Rotterdam_POIs folder
-filetype: shapefile
-source: brightspace/GEO1005 course 
+* OSM_2016_Rotterdam_POIs
+  * extracted: Locations of schools, hospitals, nursing homes
+  * filetype: shapefile
+  * source: brightspace/GEO1005 course 
 
-info Neighborhoods: CBS_2015_Rotterdam_buurt folder
-filetype: shapefile
-source: brightspace/GEO1005 course 
+* CBS_2015_Rotterdam_buurt 
+  * extracted: Information about Neighborhoods, neighborhood outlines: 
+  * filetype: shapefile
+  * source: brightspace/GEO1005 course, CBS
 
-Pollution levels dataset: result_rotterdam_g599_mt2017_j2016_rpgw.csv
-filetype: .csv
-source: www.nsl-monitoring.nl
+* Pollution levels dataset: result_rotterdam_g599_mt2017_j2016_rpgw.csv
+   * extracted: Data points with yearly average of PM10, PM2,5 and NO2 in μg/m3
+   * filetype: .csv
+   * source: www.nsl-monitoring.nl
 
 Neighborhood population dataset: Population neighborhoods Rotterdam.xlsx
 filetype: .xlsx
