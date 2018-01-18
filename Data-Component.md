@@ -3,12 +3,12 @@
 The following datasets were used during the development of the tool.
 
 * OSM_2016_Rotterdam_POIs
-  * extracted: Locations of schools, hospitals, nursing homes
+  * extracted: Information about schools, hospitals, nursing homes (names, location)
   * filetype: shapefile
   * source: brightspace/GEO1005 course 
 
 * CBS_2015_Rotterdam_buurt 
-  * extracted: Information about Neighborhoods, neighborhood outlines: 
+  * extracted: Information about Neighborhoods (names, population statistics), neighborhood outlines: 
   * filetype: shapefile
   * source: brightspace/GEO1005 course, CBS
 
@@ -18,7 +18,7 @@ The following datasets were used during the development of the tool.
    * source: www.nsl-monitoring.nl
 
 * ligging_industrie_co2
-   * extracted: Industry locations 
+   * extracted: Industry locations, names
    * filetype: shapefile
    * source: Dr. Jorge Lopes Gil
 
