@@ -17,6 +17,16 @@ The following datasets were used during the development of the tool.
    * filetype: .csv
    * source: www.nsl-monitoring.nl
 
+* ligging_industrie_co2
+   * extracted: Industry locations 
+   * filetype: shapefile
+   * source: dr. J.A. Giles
+
+* TOP10NL_2015_Rotterdam_37W and TOP10NL_2015_Rotterdam_37O
+   * extracted: Primary Roads
+   * filetype: converted from .gml to .shp
+   * source: brightspace/GEO1005 course, Top10NL
+
 Neighborhood population dataset: Population neighborhoods Rotterdam.xlsx
 filetype: .xlsx
 source: "https://rotterdam.buurtmonitor.nl/jive":https://rotterdam.buurtmonitor.nl/jive
