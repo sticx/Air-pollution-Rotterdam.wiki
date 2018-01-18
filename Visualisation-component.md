@@ -1,1 +1,0 @@
-Air Quality Rotterdam is a tool to be used by experts, but to make the sdss easy to use, AirQ tries to be as intuitive as possible.
