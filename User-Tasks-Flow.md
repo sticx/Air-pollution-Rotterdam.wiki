@@ -1,5 +1,11 @@
-With this tool decision makers will gain insight of air quality levels of the entire Rotterdam area. The goal of this plugin is to support the municipality in making decisions regarding air quality in and around their city. 
+#Installation guide
+The released plugin file can be uploaded as a QGIS plugin instantaneously. To be able to use the plugin, follow these steps:
 
+Unzip the zip file and copy its contents to the QGIS plugins' folder ("C:\Users[USER_NAME]\.qgis2\python\plugins").
+The next step is to start QGIS and make sure the plugin is enabled in the Plugin Manager table (Plugins->Manage and install plugins..->Installed-> check "Plugin for Air Quality in Rotterdam").
+After the plugin is activated, you can look for the plugin "AirQ". 
+
+#WorkFlow
 1. The user can select the type of air pollution he wants to see on the map, he can choose from the pollution levels of PM2.5, PM10 or NO2. This will show the yearly averages of the selected pollution type on the map.
 
 2. The user can set the maximum value of the selected air pollution type, every value above the set maximum value will show up as red on the map. Notice that these values are **yearly averages** and can therefore seem deceptively low!<br>
