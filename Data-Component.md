@@ -20,7 +20,7 @@ The following datasets were used during the development of the tool.
 * ligging_industrie_co2
    * extracted: Industry locations 
    * filetype: shapefile
-   * source: dr. J.A. Giles
+   * source: Dr. Jorge Lopes Gil
 
 * TOP10NL_2015_Rotterdam_37W and TOP10NL_2015_Rotterdam_37O
    * extracted: Primary Roads
