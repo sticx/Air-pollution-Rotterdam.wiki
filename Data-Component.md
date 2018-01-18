@@ -1,6 +1,6 @@
 ## Used datasets
-
-The following datasets were used during the development of the tool.
+The Air Quality Rotterdam plugin utilizes multiple datasets, most of them have been used as layers.  
+In the overview below the datasets can be found that were used during the development of the plugin. 
 
 * OSM_2016_Rotterdam_POIs
   * extracted: Information about schools, hospitals, nursing homes (names, location)
@@ -33,7 +33,8 @@ The following datasets were used during the development of the tool.
 
 * Google maps street & satellite view
    * extracted: background maps
-   * filetype: tiff & online
+   * layers: Google Satellite, Google Streets, GmapBackground, SatelliteBackground
+   * filetype: .tiff & online with OpenLayers
    * source: OpenLayers Plugin
 
 ## UML Model
