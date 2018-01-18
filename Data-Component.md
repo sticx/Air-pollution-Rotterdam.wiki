@@ -1,7 +1,7 @@
 ## Used datasets
-The Air Quality Rotterdam plugin utilizes multiple datasets, most of them have been used as layers.  
-In the overview below the datasets can be found that were used during the development of the plugin. 
+The Air Quality Rotterdam plugin utilizes multiple datasets, most these datasets were very large and we had to extract the parts that were needed to our plugin. Most of the files had to be manipulated further before they were useful. This is especially true for the no2_concentration, pm10_concentration and pm25_concentration layers.
 
+In the overview below the datasets can be found that were used during the development of the plugin. 
 * OSM_2016_Rotterdam_POIs
   * extracted: Information about schools, hospitals, nursing homes (names, location)
   * layers: Schools, Hospitals, Nursing_homes
