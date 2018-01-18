@@ -38,5 +38,6 @@ In the overview below the datasets can be found that were used during the develo
    * source: OpenLayers Plugin
 
 ## UML Model
+The UML diagram of the Air Quality Rotterdam plugin, and gives a general impression of our data model. 
 ![](https://i.imgur.com/OaLZ2Qx.png?1)
 **Figure:** UML Diagram Air Quality Rotterdam
