@@ -19,7 +19,3 @@ After the plugin is activated, you can look for the plugin "AirQ".
  ![](https://i.imgur.com/e8lpbCX.png)
 
 6. Lastly the user can add notes about his findings regarding the points he was interested in and save it to a text file, all the information of the selected neighbourhood will be stored in the file as well. 
-
-# Graphical User Interface Design
-
-![GUI sketch](https://github.com/sticx/Air-pollution-Rotterdam/blob/master/GUI%20sketch.jpeg)
